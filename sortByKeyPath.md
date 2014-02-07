@@ -23,6 +23,6 @@ var list = [
   }
 ];
 
-_(list).sortByKeyPath("info.favoriteColor");
+_(list).sortByKeyPath("info.age");
 // --> [{name:"bar", ...}, {name:"zar", ...}, {name:"foo", ...}]
 ```
