@@ -22,3 +22,4 @@ var list = [
 
 _(list).countByKeyPath("info.favoriteColor");
 // --> {"red" : 2, "green" : 1}
+```
