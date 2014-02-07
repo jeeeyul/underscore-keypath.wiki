@@ -100,5 +100,33 @@ var list = [
 _(list).pluckByKeyPath("foo.bar"); // --> ["first", "second"]
 ```
 
-### whereByKeyPath(list, query)
-### findWhereByKeyPath(list, query)
+## whereByKeyPath(list, query)
+Returns a array which contains elements which are matched with given query(key-value json) object.
+* list : collection to query.
+* query : filter that composed with key and expected value.
+
+```javascript
+var list = [
+  {
+    name : "foo",
+    age : 1,
+    tag : "home"
+  },
+  {
+    name : "bar",
+    age : 2,
+    tag : "home",
+  },
+  {
+    name : "zar",
+    age : 3,
+    tag : "work"
+  }
+];
+
+_(list).whereByKeyPath({tag : "home"});
+// --> [{name:"foo", age:1, tag:"home"}, {name:"bar", age:2, tag:"home"}]
+```
+
+
+## findWhereByKeyPath(list, query)
