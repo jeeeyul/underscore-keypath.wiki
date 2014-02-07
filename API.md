@@ -1,5 +1,4 @@
-## Extensions for Object
-### valueForKeyPath(obj, keyPath, fallbackValue)
+## valueForKeyPath(obj, keyPath, fallbackValue)
 Returns value for given key path("." separated property names)
 
 * obj : An object to get value of property.
