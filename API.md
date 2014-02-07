@@ -43,15 +43,15 @@ _(foo).valueForKeyPath("bar.name") // --> Hello
 //                        will be passed as "this" to getter
 ```
 #### Access Array
+You can access elements in array with number:
 ```javascript
-
 var obj = {
   data : ["foo", "bar"]
 };
 
 _(obj).valueForKeyPath("data.0"); // --> "foo"
 ```
-What if current context is an instance of Array, You can use element selector on your key path.
+What if current context is an instance of Array, You can use element selector(starts with "@") on your key path.
 * @first : first element
 * @last : last element
 * @max : max value element
