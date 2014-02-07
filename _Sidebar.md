@@ -4,3 +4,7 @@
  * [[pluckByKeyPath]]
  * [[whereByKeyPath]]
  * [[findWhereByKeyPath]]
+ * [[countByKeyPath]]
+ * [[sortByKeyPath]]
+ * [[groupByKeyPath]]
+ * [[indexByKeyPath]]
