@@ -1,6 +1,6 @@
 Returns a array which contains elements which are matched with given query(key-value json) object.
 
-whereByKeyPath(list, query)
+#### whereByKeyPath(list, query)
 * list : collection to query.
 * query : filter that composed with key and expected value.
 
