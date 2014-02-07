@@ -74,11 +74,15 @@ _(elements).valueForKeyPath("@last.@max"); // --> 50
 
 > These element selectors are read-only for now.
 
-### setValueForKeyPath(obj, keyPath, newValue)
+## setValueForKeyPath(obj, keyPath, newValue)
 Do you really need description for this function? Really?
 
-## Extensions for collection
-### pluckByKeyPath(list, keyPath)
+## pluckByKeyPath(list, keyPath)
+Plucks and returns an array with given key path.
+
+* list : a collection
+* keyPath : keyPath to pluck
+
 ```javascript
 var list = [
   {
