@@ -1,6 +1,6 @@
 Just same as whereByKeypath but it returns only first matching element not an array.
 
-### findWhereByKeyPath(list, query)
+#### findWhereByKeyPath(list, query)
 * list : a collection to lookup
 * query : key-value JSON Object to find.
 
