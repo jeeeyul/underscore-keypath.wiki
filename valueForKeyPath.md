@@ -1,5 +1,6 @@
 Returns value for given key path("." separated property names)
 
+#### valueForKeyPath(obj, keyPath, [fallbackValue])
 * obj : An object to get value of property.
 * keyPath : "." separated property path. 
 * fallbackValue : fallback value which will be retuned when there is no matching value for given key path.
