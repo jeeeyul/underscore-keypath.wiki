@@ -1,4 +1,4 @@
-### countByKeyPath(array, keyPath)
+#### countByKeyPath(array, keyPath)
 
 ```javascript
 var list = [
