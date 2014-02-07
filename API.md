@@ -40,11 +40,17 @@ What if current context is an instance of Array, You can use element selector on
 * @size : size of array
 
 ```javascript
-var obj = {
-  list : [1, 2, 3, 4, 5]
-}
+var elements = [
+  {
+     data : [1, 2, 3, 4, 5]
+  },
+  {
+     data : [10, 20, 30, 40, 50]
+  }
+]
 
-_(obj).valueForKeyPath("list.@size"); // --> 5
+_(elements).valueForKeyPath("@first.@size"); // --> 5
+_(elements).valueForKeyPath("@last.@max"); // --> 50
 ```
 
 ### setValueForKeyPath(obj, keyPath, newValue)
