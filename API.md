@@ -1,4 +1,3 @@
-# API
 ## Extensions for Object
 ### valueForKeyPath(obj, keyPath, fallbackValue)
 ```javascript
