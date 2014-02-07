@@ -1,3 +1,5 @@
+## countByKeyPath(array, keyPath)
+
 ```javascript
 var list = [
   {
