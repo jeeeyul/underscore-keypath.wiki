@@ -1,0 +1,74 @@
+Returns value for given key path("." separated property names)
+
+* obj : An object to get value of property.
+* keyPath : "." separated property path. 
+* fallbackValue : fallback value which will be retuned when there is no matching value for given key path.
+
+```javascript
+var obj = {
+  foo : {
+    bar : "test"
+  }
+};
+
+_(obj).valueForKeyPath("foo.bar"); // --> "test"
+_(obj).valueForKeyPath("foo.notExistingProperty", "fallback"); // --> "fallback"
+```
+#### Getter method
+What if there is a getter for given keypath, **underscore-keypath** tries to use it.
+```javascript
+var bar = {
+  _name : "Hello",
+  _valid : true
+};
+
+bar.getName = function(){
+  return this._name;
+};
+
+bar.isValid = function(){
+  return this._valid;
+}
+
+_(bar).valueForKeyPath("name"); // --> "Hello"
+_(bar).valueForKeyPath("valid"); // --> true
+
+var foo = {
+  "bar" : bar
+};
+
+_(foo).valueForKeyPath("bar.name") // --> Hello
+//                      ^^^ 
+//                        will be passed as "this" to getter
+```
+#### Access Array
+You can access elements in array with number:
+```javascript
+var obj = {
+  data : ["foo", "bar"]
+};
+
+_(obj).valueForKeyPath("data.0"); // --> "foo"
+```
+What if current context is an instance of Array, You can use element selector(starts with "@") on your key path.
+* @first : first element
+* @last : last element
+* @max : max value element
+* @min : min value element
+* @size : size of array
+
+```javascript
+var elements = [
+  {
+     data : [1, 2, 3, 4, 5]
+  },
+  {
+     data : [10, 20, 30, 40, 50]
+  }
+]
+
+_(elements).valueForKeyPath("@first.@size"); // --> 5
+_(elements).valueForKeyPath("@last.@max"); // --> 50
+```
+
+> These element selectors are read-only for now.
