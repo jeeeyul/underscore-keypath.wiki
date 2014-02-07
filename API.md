@@ -38,6 +38,15 @@ _(obj).valueForKeyPath("foo.name"); // --> "Hello"
 _(obj).valueForKeyPath("foo.valid"); // --> true
 ```
 
+#### Array
+```javascript
+
+var obj = {
+  data : ["foo", "bar"]
+};
+
+_(obj).valueForKeyPath("data.0"); // --> "foo"
+
 #### @property
 What if current context is an instance of Array, You can use element selector on your key path.
 * @first : first element
