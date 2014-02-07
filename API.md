@@ -72,6 +72,8 @@ _(elements).valueForKeyPath("@first.@size"); // --> 5
 _(elements).valueForKeyPath("@last.@max"); // --> 50
 ```
 
+> These element selectors are read-only for now.
+
 ### setValueForKeyPath(obj, keyPath, newValue)
 Do you really need description for this function? Really?
 
