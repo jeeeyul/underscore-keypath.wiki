@@ -1,5 +1,11 @@
 ## Extensions for Object
 ### valueForKeyPath(obj, keyPath, fallbackValue)
+Returns value for given key path("." separated property names)
+
+* obj : An object to get value of property.
+* keyPath : "." separated property path. 
+* fallbackValue : fallback value which will be retuned when there is no matching value for given key path.
+
 ```javascript
 var obj = {
   foo : {
