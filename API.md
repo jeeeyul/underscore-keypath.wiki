@@ -110,22 +110,28 @@ var list = [
   {
     name : "foo",
     age : 1,
-    tag : "home"
+    company : {
+      name : "nodejs"
+    }
   },
   {
     name : "bar",
     age : 2,
-    tag : "home",
+    company : {
+      name : "nodejs"
+    }
   },
   {
     name : "zar",
     age : 3,
-    tag : "work"
+    company : {
+      name : "nodejs"
+    }
   }
 ];
 
-_(list).whereByKeyPath({tag : "home"});
-// --> [{name:"foo", age:1, tag:"home"}, {name:"bar", age:2, tag:"home"}]
+_(list).whereByKeyPath({"company.name" : "nodejs"});
+// --> [{name:"foo",...}, {name:"bar", ...}]
 ```
 
 
