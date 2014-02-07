@@ -1,6 +1,6 @@
 Plucks and returns an array with given key path.
 
-#### _.pluckByKeyPath(list, keyPath)
+#### pluckByKeyPath(list, keyPath)
 * list : a collection
 * keyPath : keyPath to pluck
 
