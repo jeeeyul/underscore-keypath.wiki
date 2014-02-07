@@ -19,23 +19,29 @@ _(obj).valueForKeyPath("foo.notExistingProperty", "fallback"); // --> "fallback"
 #### getter
 What if there is a getter for given keypath, **underscore-keypath** tries to use it.
 ```javascript
-var obj = {
-  foo : {
-    _name : "Hello",
-    _valid : true
-  }
+var bar = {
+  _name : "Hello",
+  _valid : true
 };
 
-obj.foo.getName = function(){
+bar.getName = function(){
   return this._name;
 };
 
-obj.foo.isValid = function(){
+bar.isValid = function(){
   return this._valid;
 }
 
-_(obj).valueForKeyPath("foo.name"); // --> "Hello"
-_(obj).valueForKeyPath("foo.valid"); // --> true
+_(bar).valueForKeyPath("name"); // --> "Hello"
+_(bar).valueForKeyPath("valid"); // --> true
+
+var foo = {
+  "bar" : bar
+};
+
+_(foo).valueForKeyPath("bar.name") // --> Hello
+//                      ^^^ 
+//                        will be passed as "this" to getter
 ```
 
 #### Array
