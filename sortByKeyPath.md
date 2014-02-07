@@ -1,3 +1,8 @@
+#### sortByKeyPath(array, keyPath)
+* array
+* keyPath
+
+#### Example
 ```javascript
 var list = [
   {
