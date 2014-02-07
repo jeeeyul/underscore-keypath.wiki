@@ -14,7 +14,7 @@ var obj = {
 };
 
 _(obj).valueForKeyPath("foo.bar"); // --> "test"
-_(obj).valueForKeyPath("foo.notExistingProperty", "fallback"); // --> "fallback"
+_(obj).valueForKeyPath("foo.zar.notExistingProperty", "fallback"); // --> "fallback"
 ```
 #### Getter method
 What if there is a getter for given keypath, **underscore-keypath** tries to use it.
