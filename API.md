@@ -32,6 +32,21 @@ _(obj).valueForKeyPath("foo.name"); // --> "Hello"
 _(obj).valueForKeyPath("foo.valid"); // --> true
 ```
 
+What if current context is an instance of Array, You can use element selector on your key path.
+* @first : first element
+* @last : last element
+* @max : max value element
+* @min : min value element
+* @size : size of array
+
+```javascript
+var obj = {
+  list : [1, 2, 3, 4, 5]
+}
+
+_(obj).valueForKeyPath("list.@size"); // --> 5
+```
+
 ### setValueForKeyPath(obj, keyPath, newValue)
 Do you really need description for this function? Really?
 
