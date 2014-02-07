@@ -1,5 +1,8 @@
 #### countByKeyPath(array, keyPath)
+* array
+* keypath
 
+#### example
 ```javascript
 var list = [
   {
