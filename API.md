@@ -43,7 +43,7 @@ _(foo).valueForKeyPath("bar.name") // --> Hello
 //                      ^^^ 
 //                        will be passed as "this" to getter
 ```
-
+#### Access Array
 ```javascript
 
 var obj = {
@@ -52,8 +52,6 @@ var obj = {
 
 _(obj).valueForKeyPath("data.0"); // --> "foo"
 ```
-
-#### Special @properies for array
 What if current context is an instance of Array, You can use element selector on your key path.
 * @first : first element
 * @last : last element
