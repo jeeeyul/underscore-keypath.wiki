@@ -46,7 +46,7 @@ var obj = {
 };
 
 _(obj).valueForKeyPath("data.0"); // --> "foo"
-
+```
 #### @property
 What if current context is an instance of Array, You can use element selector on your key path.
 * @first : first element
