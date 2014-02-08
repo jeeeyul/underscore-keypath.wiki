@@ -43,6 +43,24 @@ _(foo).valueForKeyPath("bar.name") // --> Hello
 //                      ^^^ 
 //                        will be passed as "this" to getter
 ```
+
+#### Function property
+Each segment in key path can be used to call a function of current context:
+
+```javascript
+var foo = {
+  bar : function(){
+    return {
+      zar : function(){
+        return "cool!";
+      }    
+    }
+  }
+};
+
+_(foo).valueForKeyPath("bar.zar"); // --> "cool!"
+```
+
 #### Access Array
 You can access elements in array with number:
 ```javascript
