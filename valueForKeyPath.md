@@ -3,7 +3,7 @@ You can call this method with "setValueForKeyPath" also.
 
 #### valueForKeyPath(obj, keyPath, [fallbackValue])
 * obj : An object to get value of property.
-* keyPath : "." separated property path. 
+* keyPath : "." separated property names
 * fallbackValue : fallback value which will be retuned when there is no matching value or null or undefined for given key path.
 
 ```javascript
