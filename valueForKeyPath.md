@@ -1,10 +1,10 @@
-Returns value for given key path("." separated property names)
+Returns a value for given key path("." separated property names)
 You can call this method with "setValueForKeyPath" also.
 
 #### valueForKeyPath(obj, keyPath, [fallbackValue])
 * obj : An object to get value of property.
 * keyPath : "." separated property path. 
-* fallbackValue : fallback value which will be retuned when there is no matching value for given key path.
+* fallbackValue : fallback value which will be retuned when there is no matching value or null or undefined for given key path.
 
 ```javascript
 var obj = {
