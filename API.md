@@ -1,7 +1,7 @@
+## valueForKeyPath(obj, keyPath, [fallbackValue])
 Returns a value for given key path("." separated property names)
 You can call this method with "setValueForKeyPath" also.
 
-### valueForKeyPath(obj, keyPath, [fallbackValue])
 * obj : An object to get value of property.
 * keyPath : "." separated property names
 * fallbackValue : fallback value which will be retuned when there is no matching value or null or undefined for given key path.
@@ -44,7 +44,7 @@ _(foo).valueForKeyPath("bar.name") // --> Hello
 //                        will be passed as "this" to getter
 ```
 
-#### Function property
+### Function property
 Each segment in key path can be used to call a function of current context:
 
 ```javascript
@@ -61,7 +61,7 @@ var foo = {
 _(foo).valueForKeyPath("bar.zar"); // --> "cool!"
 ```
 
-#### Access Array
+### Access Array
 You can access elements in array with number:
 ```javascript
 var obj = {
