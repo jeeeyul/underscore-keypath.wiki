@@ -256,5 +256,14 @@ _(list).sortByKeyPath("info.age");
 ```
 
 ## groupByKeyPath(array, keypath)
+```javascript
+_(list).groupByKeyPath("info.favoriteColor");
+/* 
+ * {
+ *   "red" : [{name : "foo", ...}, {name : "zar", ...}],
+ *   "green": [{name : "bar", ...}]
+ * }
+ */
+```
 
 ## indexByKeyPath(array, keypath)
