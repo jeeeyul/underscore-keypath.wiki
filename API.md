@@ -58,7 +58,7 @@ var foo = {
   }
 };
 
-_(foo).valueForKeyPath("bar.zar"); // --> "cool!"
+_(foo).valueForKeyPath("bar.zar"); // --> foo.bar().zar() : "cool!" 
 ```
 
 ### Access Array
@@ -94,7 +94,8 @@ _(elements).valueForKeyPath("@last.@max"); // --> 50
 > These element selectors are read-only for now.
 
 ## setValueForKeyPath(obj, keypath, newValue)
-
+Sets a value for property of given key path to given object.
+What if there is no matching context in given object, it will be ignored.
 
 
 ## pluckByKeyPath(list, keyPath)
