@@ -253,3 +253,7 @@ var list = [
 _(list).sortByKeyPath("info.age");
 // --> [{name:"bar", ...}, {name:"zar", ...}, {name:"foo", ...}]
 ```
+
+#### groupByKeyPath(array, keypath)
+
+#### indexByKeyPath(array, keypath)
