@@ -256,6 +256,10 @@ _(list).sortByKeyPath("info.age");
 ```
 
 ## groupByKeyPath(array, keypath)
+Groups elements in an array with given key path.
+*array : array to group
+*keypath : key path to use as group key 
+
 ```javascript
 _(list).groupByKeyPath("info.favoriteColor");
 /* 
@@ -267,3 +271,15 @@ _(list).groupByKeyPath("info.favoriteColor");
 ```
 
 ## indexByKeyPath(array, keypath)
+Same as groupByKeyPath, but it assumes that each group key value is unique over the elements.
+What if multiple elements have same value for given index key path, they are ignored but first one.
+
+```javascript
+_(list).groupByKeyPath("info.favoriteColor");
+/* 
+ * {
+ *   "red" : {name : "foo", ...},
+ *   "green": {name : "bar", ...}
+ * }
+ */
+```
