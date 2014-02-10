@@ -92,3 +92,30 @@ _(elements).valueForKeyPath("@last.@max"); // --> 50
 ```
 
 > These element selectors are read-only for now.
+
+## setValueForKeyPath(obj, keypath, newValue)
+
+
+
+## pluckByKeyPath(list, keyPath)
+Plucks and returns an array with given key path.
+
+* list : a collection
+* keyPath : keyPath to pluck
+
+```javascript
+var list = [
+  {
+    foo : {
+      bar : "first"
+    }
+  },
+  {
+    foo : {
+      bar : "second"
+    }
+  }
+];
+
+_(list).pluckByKeyPath("foo.bar"); // --> ["first", "second"]
+```
