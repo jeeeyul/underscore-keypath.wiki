@@ -284,3 +284,18 @@ _(list).groupByKeyPath("info.favoriteColor");
  * }
  */
 ```
+
+## hasKeyPath(array, keypath)
+```javascript
+var fixture = {
+  foo : {
+    bar : "zar"
+  }
+};
+fixture.getName = function(){
+  return "fixture";
+};
+
+_(fixture).hasKeyPath("foo.bar"); // --> true
+_(fixture).hasKeyPath("name"); // --> true
+```
