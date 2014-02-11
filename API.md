@@ -3,7 +3,7 @@ Returns a value for given key path("." separated property names)
 You can call this method with "setValueForKeyPath" also.
 
 * obj : An object to get value of property.
-* keyPath : "." separated property names
+* keyPath : "." separated property names or an array containing property names.
 * fallbackValue : fallback value which will be retuned when there is no matching value or null or undefined for given key path.
 
 ```javascript
@@ -14,6 +14,7 @@ var obj = {
 };
 
 _(obj).valueForKeyPath("foo.bar"); // --> "test"
+_(obj).valueForKeyPath(["foo", "bar"]); // --> "test"
 _(obj).valueForKeyPath("foo.zar.notExistingProperty", "fallback"); // --> "fallback"
 ```
 #### Getter method
