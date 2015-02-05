@@ -74,9 +74,9 @@ _(obj).valueForKeyPath("data.0"); // --> "foo"
 What if current context is an instance of Array, You can use element selector(starts with "@") on your key path.
 * @first : first element
 * @last : last element
-* @max : max value element
-* @min : min value element
-* @size : size of array
+* @max : (READONLY) max value element
+* @min : (READONLY) min value element
+* @size : (READONLY) size of array
 
 ```javascript
 var elements = [
@@ -91,8 +91,6 @@ var elements = [
 _(elements).valueForKeyPath("@first.@size"); // --> 5
 _(elements).valueForKeyPath("@last.@max"); // --> 50
 ```
-
-> These element selectors are read-only for now.
 
 ## setValueForKeyPath(obj, keypath, newValue)
 Sets a value for property of given key path to given object.
